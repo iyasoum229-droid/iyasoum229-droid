@@ -36,28 +36,58 @@
 
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-## 📂 Projects
+## 📌 Projects
 
-### 😴 Sleep Alert — Embedded driver drowsiness detection (Mar – Apr 2026)
-- Real-time face and eye detection with OpenCV (Haar Cascades) and CLAHE contrast enhancement
-- Three-state classification (Awake / Drowsy / Critical) from a drowsiness score computed over a sliding window of 15 frames
-- **Tools:** Python, OpenCV, Streamlit. Visual and audio alerts plus a live monitoring dashboard
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### 🔐 IoT Biometric Authentication
-- Multimodal authentication system combining voice recognition and face identification
-- **Tools:** webcam, Python, OpenCV (YuNet / SFace), MFCC / DTW for voice processing, SQLite for user management
+📁 <b>Sleep Alert</b> &nbsp;<code>Public</code><br><br>
+Embedded driver drowsiness detection: real-time face and eye tracking with OpenCV, 3-state alerts (Awake / Drowsy / Critical) and a live monitoring dashboard.<br><br>
+🔵 Python · OpenCV · Streamlit
 
-### 🚁 Drone FireEye — Early forest fire detection
-- Aerial surveillance solution designed to spot early signs of fire and speed up response
-- **Hardware & tools:** drone with SpeedyBee flight controller, ESP32-CAM, FTDI adapter for testing and programming, Arduino IDE, Wi-Fi video streaming
+</td>
+<td width="50%" valign="top">
 
-### 🔗 Other repositories I work with
+📁 <b>IoT Biometric Authentication</b> &nbsp;<code>Public</code><br><br>
+Multimodal authentication system combining voice recognition (MFCC / DTW) and face identification (YuNet / SFace), with SQLite user management.<br><br>
+🔵 Python · OpenCV · SQLite
 
-| Repository | Description |
-|------------|-------------|
-| [IoT Intrusion Detection](https://github.com/najzdev/IoT-Intrusion-Detection-) | Detecting intrusions and attacks in IoT networks |
-| [Sensor Anomaly](https://github.com/najzdev/sensor-anomaly) | Detecting anomalies in sensor data |
-| [Smart Lock Authentication System](https://github.com/maryamelkhiari04/Smart_Lock_Authentication_System) | Authentication system for a smart lock |
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+📁 <b>Drone FireEye</b> &nbsp;<code>Public</code><br><br>
+Aerial surveillance drone for early forest fire detection, with ESP32-CAM Wi-Fi video streaming and a SpeedyBee flight controller.<br><br>
+🔴 C++ · ESP32-CAM · Arduino
+
+</td>
+<td width="50%" valign="top">
+
+📁 <a href="https://github.com/najzdev/IoT-Intrusion-Detection-"><b>IoT-Intrusion-Detection</b></a> &nbsp;<code>Public</code><br><br>
+Detecting intrusions and attacks in IoT networks.<br><br>
+🔵 Python
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+📁 <a href="https://github.com/najzdev/sensor-anomaly"><b>sensor-anomaly</b></a> &nbsp;<code>Public</code><br><br>
+Detecting anomalies in sensor data.<br><br>
+🔵 Python
+
+</td>
+<td width="50%" valign="top">
+
+📁 <a href="https://github.com/maryamelkhiari04/Smart_Lock_Authentication_System"><b>Smart_Lock_Authentication_System</b></a> &nbsp;<code>Public</code><br><br>
+Authentication system for a smart lock.<br><br>
+🟠 IoT / Embedded
+
+</td>
+</tr>
+</table>
 
 ## 🎓 Education
 
