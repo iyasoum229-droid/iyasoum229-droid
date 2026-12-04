@@ -12,25 +12,29 @@
 
 ## 🛠️ Tech stack
 
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat&logo=mathworks&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat&logo=arduino&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat&logo=espressif&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat&logo=raspberrypi&logoColor=white)
-![Linux](https://img.shields.io/badge/Embedded_Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
-![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=flat&logo=kicad&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+**Embedded & IoT**
 
-**Embedded & IoT:** C/C++, Arduino, ESP32, ESP32-CAM, Raspberry Pi, embedded Linux, sensors and actuators
-**Protocols:** UART, SPI, I2C, serial communication, Wi-Fi
-**Flight control:** SpeedyBee flight controller, Betaflight configuration and integration
-**Electronics & prototyping:** KiCad, Proteus, FTDI
-**Signal & image processing:** MFCC, DTW, MATLAB, Python, OpenCV
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black) ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white) ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white) ![ESP32-CAM](https://img.shields.io/badge/ESP32--CAM-C0392B?style=for-the-badge&logo=espressif&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white) ![Embedded Linux](https://img.shields.io/badge/Embedded_Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Sensors & Actuators](https://img.shields.io/badge/Sensors_&_Actuators-607D8B?style=for-the-badge)
+
+**Protocols**
+
+![UART](https://img.shields.io/badge/UART-8E44AD?style=for-the-badge) ![SPI](https://img.shields.io/badge/SPI-2980B9?style=for-the-badge) ![I2C](https://img.shields.io/badge/I2C-16A085?style=for-the-badge) ![Serial Communication](https://img.shields.io/badge/Serial_Communication-7F8C8D?style=for-the-badge) ![Wi-Fi](https://img.shields.io/badge/Wi--Fi-27AE60?style=for-the-badge)
+
+**Flight control**
+
+![SpeedyBee Flight Controller](https://img.shields.io/badge/SpeedyBee_Flight_Controller-F39C12?style=for-the-badge) ![Betaflight](https://img.shields.io/badge/Betaflight-E67E22?style=for-the-badge)
+
+**Electronics & prototyping**
+
+![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white) ![Proteus](https://img.shields.io/badge/Proteus-1ABC9C?style=for-the-badge) ![FTDI](https://img.shields.io/badge/FTDI-34495E?style=for-the-badge)
+
+**Signal & image processing**
+
+![MFCC](https://img.shields.io/badge/MFCC-D35400?style=for-the-badge) ![DTW](https://img.shields.io/badge/DTW-C0392B?style=for-the-badge) ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+
+**Tools**
+
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ## 📂 Projects
 
