@@ -1,4 +1,6 @@
-# Hi, I'm Soumaya Iddaha 👋
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&duration=3000&pause=1200&color=FF4FA3&center=true&vCenter=true&width=700&height=60&lines=Hi,+I'm+Soumaya+Iddaha+%F0%9F%91%8B;Embedded+Systems+%26+IoT+Student" alt="Hi, I'm Soumaya Iddaha" />
+</h1>
 
 **Embedded Systems & IoT student** from Morocco 🇲🇦. I build smart, connected devices where hardware meets software.
 
@@ -49,8 +51,9 @@ Embedded driver drowsiness detection: real-time face and eye tracking with OpenC
 </td>
 <td width="50%" valign="top">
 
-📁 <b>IoT Biometric Authentication</b> &nbsp;<code>Public</code><br><br>
-Multimodal authentication system combining voice recognition (MFCC / DTW) and face identification (YuNet / SFace), with SQLite user management.<br><br>
+📁 <a href="https://github.com/maryamelkhiari04/Smart_Lock_Authentication_System"><b>IoT Biometric Authentication</b></a> &nbsp;<code>Public</code><br><br>
+Multimodal authentication system combining voice recognition (MFCC / DTW) and face identification (YuNet / SFace), with SQLite user management.<br>
+🔗 <a href="https://github.com/maryamelkhiari04/Smart_Lock_Authentication_System">View repository</a><br><br>
 🔵 Python · OpenCV · SQLite
 
 </td>
@@ -79,13 +82,7 @@ Detecting anomalies in sensor data.<br><br>
 🔵 Python
 
 </td>
-<td width="50%" valign="top">
-
-📁 <a href="https://github.com/maryamelkhiari04/Smart_Lock_Authentication_System"><b>Smart_Lock_Authentication_System</b></a> &nbsp;<code>Public</code><br><br>
-Authentication system for a smart lock.<br><br>
-🟠 IoT / Embedded
-
-</td>
+<td width="50%"></td>
 </tr>
 </table>
 
